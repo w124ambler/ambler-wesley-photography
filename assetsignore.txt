@@ -1,7 +1,5 @@
+
 wrangler.jsonc
-.assetsignore
 README.md
-.git
-.github
-node_modules
-.DS_Store
+.assetsignore
+assetsignore.txt
